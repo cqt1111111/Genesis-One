@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6f0">
+  <meta name="description" content="Genesis 的个人作品集。探索项目、经历和联系方式。">
+  <title>Genesis — 个人作品集</title>
+  <link rel="icon" type="image/svg+xml" href="assets/emblem.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="field.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></symbol>
+    <symbol id="external" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15"/></symbol>
+    <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.8" ry="10"/><path d="M2 12h20M4 6.2Q12 10 20 6.2M4 17.8Q12 14 20 17.8"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" d="M12 .9a11.4 11.4 0 0 0-3.6 22.21c.57.1.78-.24.78-.55v-2.14c-3.18.69-3.84-1.35-3.84-1.35-.52-1.32-1.27-1.67-1.27-1.67-1.04-.71.08-.7.08-.7 1.15.08 1.75 1.18 1.75 1.18 1.02 1.75 2.68 1.25 3.33.96.1-.74.4-1.25.73-1.54-2.54-.28-5.21-1.26-5.21-5.63 0-1.25.45-2.27 1.18-3.07-.12-.29-.51-1.45.11-3.03 0 0 .96-.31 3.14 1.17a10.8 10.8 0 0 1 5.72 0c2.18-1.48 3.14-1.17 3.14-1.17.62 1.58.23 2.74.11 3.03.73.8 1.18 1.82 1.18 3.07 0 4.38-2.67 5.34-5.22 5.62.41.36.78 1.06.78 2.13v3.14c0 .31.21.66.79.55A11.4 11.4 0 0 0 12 .9Z"/>
+    </symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect width="13" height="15" x="8" y="7" rx="1.5"/><path d="M15 4V2H3v14h2"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/></symbol>
+    <symbol id="hand" viewBox="0 0 24 24"><path d="M7 11V5a1.6 1.6 0 0 1 3.2 0v6-8a1.6 1.6 0 0 1 3.2 0v8-6.5a1.6 1.6 0 0 1 3.2 0V12 7.5a1.6 1.6 0 0 1 3.2 0v7.4q0 5-4.2 7H10q-2-.4-4.3-4.2L2.4 12c-.9-2.6 2-3.2 3.1-1.6L7 13Z"/></symbol>
+  </svg>
+  <a class="skip" href="#projects" data-en="Skip to projects">跳至项目</a>
+  <header class="masthead">
+    <div class="wrap bar">
+      <a class="wordmark" href="#home" aria-label="Genesis"><img src="assets/emblem.svg" alt="" width="40" height="40">Genesis</a>
+      <nav id="nav" aria-label="主导航" data-label="Navigation">
+        <a href="#home" data-en="Home" aria-current="page">首页</a>
+        <a href="#projects" data-en="Projects">项目</a>
+        <a href="#experience" data-en="Experience">经历</a>
+        <a href="#about" data-en="About">关于我</a>
+        <a href="#contact" data-en="Contact">联系</a>
+      </nav>
+      <div class="utilities">
+        <button class="language js" type="button" lang="en" aria-label="Switch to English">
+          <svg class="icon" aria-hidden="true"><use href="#globe"/></svg><span>EN</span>
+        </button>
+        <button type="button" class="menu js" aria-controls="nav" aria-expanded="false" aria-label="导航菜单" data-label="Navigation menu"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+
+  <main id="screens">
+    <section class="page" id="home" aria-labelledby="name">
+      <div class="wrap spread">
+        <div class="intro">
+          <div class="role" lang="en"><i></i>AI Application Developer</div>
+          <h1 id="name" lang="en">Genesis<span>.</span></h1>
+          <div class="actions">
+            <a class="primary" href="#projects"><span data-en="View projects">查看项目</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a class="github" href="https://github.com/cqt1111111" target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true"><use href="#github"/></svg>GitHub<svg class="icon diagonal" aria-hidden="true"><use href="#external"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="atlas" role="group" aria-label="交互星图" data-label="Interactive navigation map">
+          <div class="map">
+            <canvas class="field" aria-hidden="true"></canvas>
+            <a class="node n0" href="#projects" data-info="股票研究、模糊推理、视觉识别与机器人" data-hint="Four projects in AI, vision and robotics">
+              <i></i><span data-en="Projects">项目</span><svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+            </a>
+            <a class="node n1" href="#experience" data-info="学习与实习时间轴" data-hint="Education and internship timeline">
+              <i></i><span data-en="Experience">经历</span><svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+            </a>
+            <a class="node n2" href="#about" data-info="从工具找到对应项目" data-hint="Explore projects by tool">
+              <i></i><span data-en="About">关于我</span><svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+            </a>
+            <a class="node n3" href="#contact" data-info="邮箱与 GitHub" data-hint="Email and GitHub">
+              <i></i><span data-en="Contact">联系</span><svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+            </a>
+          </div>
+          <div class="guide"><svg class="icon" aria-hidden="true"><use href="#hand"/></svg><span data-en="Drag to rotate, select a node to explore">拖动旋转，点击节点进入</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="projects" aria-labelledby="projects-title">
+      <div class="wrap collection">
+        <div class="section-head">
+          <h2 id="projects-title" data-en="Selected projects">精选项目</h2>
+          <div class="choices" role="group" aria-label="选择项目" data-label="Choose a project">
+            <a href="#projects/stock"><b>01</b><strong data-en="Stock research">股票研究</strong></a>
+            <a href="#projects/air"><b>02</b><strong>AirRisk-FIS</strong></a>
+            <a href="#projects/pet"><b>03</b><strong>PetVision</strong></a>
+            <a href="#projects/robot"><b>04</b><strong>TurtleBot3</strong></a>
+          </div>
+        </div>
+        <div class="spread">
+          <div class="case-list">
+            <article class="case" data-project="stock">
+              <div class="role"><i></i>01 / <small data-en="Full stack">全栈开发</small></div>
+              <h3><span data-en="Stock Research Assistant">AI 股票研究助手</span></h3>
+              <p data-en="How do you tell that a quote is stale when a data source goes down? The screen distinguishes an expired cache from an API failure and shows when the data was last refreshed.">行情接口失效时，用户怎样知道自己看到的是不是新数据？我把刷新时间、缓存过期和接口失败做成了不同的页面状态，让用户可以判断数据是否还值得参考。</p>
+              <p data-en="I built the watchlist, candidate list and announcement views in React and TypeScript. A FastAPI service handles queries and refreshes, switching providers or using cached results if a source is unavailable.">我用 React 和 TypeScript 实现自选股、候选股和公告风险视图。后端用 FastAPI 提供查询与刷新接口，并在行情源不可用时切换数据源或读取缓存。</p>
+              <p class="tools">React / TypeScript / FastAPI / SQLite</p>
+            </article>
+            <article class="case" data-project="air">
+              <div class="role"><i></i>02 / <small data-en="Machine learning">机器学习</small></div>
+              <h3><span>AirRisk-FIS</span></h3>
+              <p data-en="With two pollutants held constant, increasing the third should leave the predicted risk unchanged or increase it. I used this condition to check monotonicity.">把另外两个变量固定下来，单独提高一种污染物的浓度，模型预测的风险应当保持不变或上升。我用这个条件检查模型的单调性。</p>
+              <p data-en="I normalized PM₂.₅, SO₂ and NO₂ concentrations, created training, validation and test sets, then compared conventional and monotonic fuzzy inference systems in MATLAB.">我将 PM₂.₅、SO₂ 和 NO₂ 数据归一化，划分训练集、验证集和测试集，在 MATLAB 中比较传统模糊推理系统和单调模糊推理系统的表现。</p>
+              <dl class="metrics"><div><dt>RMSE</dt><dd>0.005638</dd></div><div><dt>R²</dt><dd>0.9981</dd></div><div><dt data-en="Monotonic consistency">单调一致性</dt><dd>100%</dd></div></dl>
+              <p class="tools">MATLAB / TSK Fuzzy System</p>
+            </article>
+            <article class="case" data-project="pet">
+              <div class="role"><i></i>03 / <small data-en="Computer vision">计算机视觉</small></div>
+              <h3><span>PetVision</span></h3>
+              <p data-en="The Oxford-IIIT Pet dataset provides bounding boxes in XML. I wrote a Python converter to put the coordinates into YOLO format and trained a detector.">Oxford-IIIT Pet 数据集的原始标注是 XML 文件。我用 Python 把目标框坐标转换成 YOLO 训练所需的格式，再训练检测模型。</p>
+              <p data-en="I ran inference locally and used OpenCV to draw the predicted labels and boxes on each image. This made it easier to spot missed detections, false positives and misaligned boxes.">模型在本地运行。我用 OpenCV 把预测类别和检测框叠加到原图上，逐张检查漏检、误检和定位偏差。</p>
+              <p class="tools">Python / YOLOv8 / OpenCV</p>
+            </article>
+            <article class="case" data-project="robot">
+              <div class="role"><i></i>04 / <small data-en="Robotics">机器人</small></div>
+              <h3><span>TurtleBot3</span></h3>
+              <p data-en="I set up a TurtleBot3 simulation in Gazebo, built a map with SLAM and used it for path planning and autonomous navigation.">我在 Gazebo 里搭建 TurtleBot3 仿真环境，用 SLAM 建图，让机器人依据地图规划路径并自主移动。</p>
+              <p data-en="In ROS Noetic I connected object recognition and speech feedback to navigation, then tested the full sequence from camera input to a spoken description.">为了让机器人能说出沿途看见的物体，我在 ROS Noetic 中把目标识别、语音反馈和导航模块接在一起，检查从获取画面到播报结果的完整流程。</p>
+              <p class="tools">ROS Noetic / Gazebo / Python / OpenCV</p>
+            </article>
+          </div>
+          <figure class="diagram">
+            <canvas class="field" aria-hidden="true"></canvas>
+            <figcaption>
+              <span class="figure-name"></span>
+              <div class="pair">
+                <button type="button" class="prev-case" aria-label="上一个项目" data-label="Previous project"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+                <button type="button" class="next-case" aria-label="下一个项目" data-label="Next project"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="experience" aria-labelledby="experience-title">
+      <div class="wrap spread">
+        <div class="timeline">
+          <h2 id="experience-title" data-en="Experience">个人经历</h2>
+          <article class="entry">
+            <button type="button" class="period" aria-pressed="true"><time>2025.07 — 2025.09</time></button>
+            <div>
+              <h3 data-en="AI Development Intern">人工智能开发实习生</h3>
+              <p data-en="Pioneer Software">先锋软件股份有限公司</p>
+            </div>
+            <p data-en="I built AI features in Python and tested model outputs. For each failure, I saved the input and reproduction steps, then reran the case after the fix.">我用 Python 开发 AI 应用，测试模型输出。遇到异常时，记录输入和复现步骤，修复后再用同一组样本验证。</p>
+          </article>
+          <article class="entry">
+            <button type="button" class="period" aria-pressed="false"><time>2023 — 2027</time></button>
+            <div>
+              <h3 data-en="Computer Science, BSc">计算机科学本科</h3>
+              <p data-en="Universiti Kebangsaan Malaysia (UKM)">马来西亚国立大学（UKM）</p>
+            </div>
+          </article>
+        </div>
+        <figure class="diagram">
+          <canvas class="field" aria-hidden="true"></canvas>
+          <figcaption><span data-en="Education and internship timeline">学习与实习时间轴</span><span>2023 — 2027</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="page" id="about" aria-labelledby="about-title">
+      <div class="wrap profile">
+        <figure class="skill-map">
+          <canvas class="field" aria-hidden="true"></canvas>
+          <figcaption>
+            <a class="related" href="#projects/stock">
+              <span>AI 股票研究助手</span>
+              <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+            </a>
+          </figcaption>
+        </figure>
+        <div class="profile-copy">
+          <h2 id="about-title" data-en="About me">关于我</h2>
+          <div class="personal">
+            <p class="lead" data-en="What does a model error look like on screen?">模型出错时，<wbr>用户会看到什么？</p>
+            <p data-en="I’m Genesis. I trace errors back from the screen. A misplaced box sends me to the coordinate conversion. A stale quote that looks current makes me check the timestamp.">我是 Genesis。我习惯从屏幕上看到的结果往回查。检测框偏了，我会先看坐标转换。旧行情看起来像刚更新过，我会检查页面上的时间戳。</p>
+          </div>
+          <div class="skills">
+            <h3 data-en="Tools & projects">工具与项目</h3>
+            <a class="skill-link" href="#projects/stock">
+              <b>01</b><span data-en="Full stack">全栈开发</span><small>React, TypeScript, FastAPI, SQLite</small>
+              <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+            </a>
+            <a class="skill-link" href="#projects/air">
+              <b>02</b><span data-en="ML">机器学习</span><small>MATLAB, TSK</small>
+              <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+            </a>
+            <a class="skill-link" href="#projects/pet">
+              <b>03</b><span data-en="Vision">计算机视觉</span><small>Python, YOLOv8, OpenCV</small>
+              <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+            </a>
+            <a class="skill-link" href="#projects/robot">
+              <b>04</b><span data-en="Robotics">机器人</span><small>ROS Noetic, Gazebo</small>
+              <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="contact" aria-labelledby="contact-title">
+      <div class="wrap spread">
+        <div class="channels">
+          <h2 id="contact-title" data-en="Get in touch">联系我</h2>
+          <div class="email-line">
+            <a class="email" href="mailto:1095233312@qq.com">1095233312@qq.com</a>
+            <button class="copy js" type="button" aria-label="复制邮箱" data-label="Copy email address">
+              <svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span role="status"></span>
+            </button>
+          </div>
+          <div class="other-links">
+            <a href="https://github.com/cqt1111111" target="_blank" rel="noopener">GitHub <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+          </div>
+        </div>
+        <figure class="signal">
+          <canvas class="field" aria-hidden="true"></canvas>
+          <figcaption>© 2026 Genesis</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap dock">
+      <div class="local-time"><svg class="icon" aria-hidden="true"><use href="#globe"/></svg><b data-en="Beijing">北京时间</b><i></i><time></time><span>UTC+8</span></div>
+      <button type="button" class="motion js" aria-label="暂停动效" data-label="Pause motion"><i></i><i></i><i></i><i></i><i></i><span>暂停动效</span></button>
+      <div class="pager js">
+        <button class="before" aria-label="上一页" data-label="Previous page"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+        <span class="page-number" aria-live="polite" aria-atomic="true">01</span>
+        <div class="pages" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+        <span>05</span>
+        <button class="after" aria-label="下一页" data-label="Next page"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+      </div>
+    </div>
+  </footer>
+  <i class="tracer" aria-hidden="true" hidden></i>
+</body>
+</html>
